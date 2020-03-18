@@ -54,7 +54,7 @@ KyT requires
    * Python library psycopg2
      Run the following command in a command window:
 
-     pip install psycopg2
+     `pip install psycopg2`
 
    * Graphviz distribution
      
