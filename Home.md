@@ -25,7 +25,7 @@ It may work with previous version as well.
 
 ## Supported DBMS servers
 This extension is compatible with the following DBMS servers:
-Cast Storage Server 3Windows and Linux.
+Cast Storage Server 3, Windows and Linux versions.
 
 ## Prerequisites
 KyT requires
@@ -78,12 +78,12 @@ IMPORTANT: be sure to follow JSON syntax (especially double the '\' symbol, and 
    * kyt-render.cmd will generate PNG, SVG and HTML/JS views
    * kyt-enlighten.cmd will generate a simple Enlighten view
      
-     **IMPORTANT: that will execute sont INSERT query to CAST schema, and generate around 10 views per transaction declared in JSON configuration file.**
+     **IMPORTANT: that will execute sont INSERT queries to CAST schema, and generate around 10 views per transaction declared in JSON configuration file.**
 
      **It is strongly recommended to do a backup of schemas prior to execute that command**
    * kyt-enlighten2.cmd will generate Enligthen view similar tp PNG and SVG ones
 
-     **IMPORTANT: that will execute sont INSERT query to CAST schema, and generate around 10 views per transaction declared in JSON configuration file.**
+     **IMPORTANT: that will execute sont INSERT queries to CAST schema, and generate around 10 views per transaction declared in JSON configuration file.**
 
      **It is strongly recommended to do a backup of schemas prior to execute that command**
 
