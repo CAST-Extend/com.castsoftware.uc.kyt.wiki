@@ -41,7 +41,31 @@ KyT requires
 * Optionally: CAST Report Generator
 
 ## Installation instructions
-TBW
+   * Python version 3.4+
+
+     Verify python version by running the following command in a command window:
+
+       `python --version`
+
+     If version is below 3.4 go and install python from https://www.python.org/downloads/
+
+     Be sure to add python interpreter in path
+
+   * Python library psycopg2
+     Run the following command in a command window:
+
+     pip install psycopg2
+
+   * Graphviz distribution
+     
+     Download from https://graphviz.gitlab.io/_pages/Download/Download_windows.html and follow the instructions.
+
+     Modify the default configuration file _try.config.json.template_ (in kyt extension bin folder) entry `"gviz-distrib-path"` with the folder containing dot.exe tool.
+
+   * vis-network distribution
+
+     It is included in the resources folder of kyt extension.
+
 
 ## Usage
 1. Create a configuration file or copy/paste template one in bin folder (try.config.json.template)
