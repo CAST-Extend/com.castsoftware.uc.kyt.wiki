@@ -42,24 +42,50 @@ TBW
 
 ## Usage
 1. Create a configuration file or copy/paste template one in bin folder (try.config.json.template)
-Mandatory options:
-* keep "config":":default:" part, and update only the gviz-distrib-path with the location where graphviz has been installed (see [Installation instructions](#installation-instructions)).
-* create (or reuse an existing) config part
-`enable` shall be set to `true`
-`bd-server`, `dp-port` and `db-schema-prefix` shall be set with analysis configuration
-`output-root-folder` shall be the root location of outputs. Parent folder must exist.
-transactions part shall list the transactions to be processed. Two options:
-1. for each transaction fullname shall indicate the fullname of transaction object, enable set to to true and subfolder shall contains of the ouput folder to be created under output-root-folder for the transaction
-2. Use automatic generation by putting only one generic item in the table:
-       ` { "automatic":true, "limit-rob":5, "limit-eff":6, "limit-sec":6 }`
-That will indicate to KyT to extract the top five riskiest transactions regarding Robustness, the top six for Efficiency and the top 7 for Security.
-Transaction's output folder will be named [ROB]_01..., [EFF]_01..., [SEC]_01...
+
+   Mandatory options:
+   * keep `"config":":default:"` part, and update only the `gviz-distrib-path` with the location where graphviz has been installed (see [Installation instructions](#installation-instructions)).
+   * create (or reuse an existing) `config` part
+     - `enable` shall be set to `true`
+     - `bd-server`, `dp-port` and `db-schema-prefix` shall be set with analysis configuration
+     - `output-root-folder` shall be the root location of outputs.
+       
+       NB: Parent folder must exist.
+     - `transactions` table shall list the transactions to be processed.
+
+       Two options:
+       1. for each transaction fullname shall indicate the fullname of transaction object, enable set to to true and subfolder shall contains of the ouput folder to be created under output-root-folder for the transaction. Like:
+
+          `{"#": "ROB, 1, TRI=2919", "subfolder": "[ROB]_01", "fullname": "C:\\Onboarding_Automation\\Webi-Install\\AipNode\\data\\deploy\\webgoat\\main_sources\\webgoat-release-v8.0.0.M26\\WebGoat-release-v8.0.0.M26\\webgoat-lessons\\sql-injection\\src\\main\\resources\\html\\SqlInjection.html", "enable": true, "enable-enlighten": true, "root-object-id": null},`
+
+          Note: `"#"` is a comment; more generally as JSON doesn't support comment, add a '#' at beginning of values to comment them out
+
+       2. Use automatic generation by putting only one generic item in the table:
+
+          ` { "automatic":true, "limit-rob":5, "limit-eff":6, "limit-sec":6 }`
+
+          That will indicate to KyT to extract the top five riskiest transactions regarding Robustness, the top six for Efficiency and the top 7 for Security.
+
+          Transaction's output folders will be named [ROB]_01..., [EFF]_01..., [SEC]_01...
 
 IMPORTANT: be sure to follow JSON syntax (especially double the '\' symbol, and don't put a ',' for last item of a table)
+
 2. Use one of the .cmd provided in bin folder:
-* kyt.cmd will run the whole process
-* kyt-extract.cmd will run the Software Intelligence facts only
-*
+   * kyt.cmd will run the whole process except the creation of view in Enlighten
+   * kyt-extract.cmd will run the Software Intelligence facts extraction only
+   * kyt-extract+process.cmd will extract facts and generates graphviz files
+   * kyt-process.cmd will generates graphviz files (assuming extract steap has already been done)
+   * kyt-render.cmd will generate PNG, SVG and HTML/JS views
+   * kyt-enlighten.cmd will generate a simple Enlighten view
+     
+     **IMPORTANT: that will execute sont INSERT query to CAST schema, and generate around 10 views per transaction declared in JSON configuration file.**
+
+     **It is strongly recommended to do a backup of schemas prior to execute that command**
+   * kyt-enlighten2.cmd will generate Enligthen view similar tp PNG and SVG ones
+
+     **IMPORTANT: that will execute sont INSERT query to CAST schema, and generate around 10 views per transaction declared in JSON configuration file.**
+
+     **It is strongly recommended to do a backup of schemas prior to execute that command**
 
 ## Expected results
 Visualisatons of transactions paths with critical violations.
