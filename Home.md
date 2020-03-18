@@ -1,6 +1,6 @@
 ## Content
 * [Description](#Description)
-* [In what situation should you install this extension ?](In what situation should you install this extension ?)
+* [In what situation should you install this extension ?](#In what situation should you install this extension)
 * [CAST AIP platform compatibility](CAST AIP platform compatibility)
 * [Supported DBMS servers](Supported DBMS servers)
 * [Prerequisites](Prerequisites)
