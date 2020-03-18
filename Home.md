@@ -1,16 +1,16 @@
 ## Content
 * [Description](#Description)
 * [In what situation should you install this extension ?](#in-what-situation-should-you-install-this-extension-)
-* [CAST AIP platform compatibility](CAST AIP platform compatibility)
-* [Supported DBMS servers](Supported DBMS servers)
-* [Prerequisites](Prerequisites)
-* [Installation instructions](Installation instructions)
-* [Usage](Usage)
-* [Expected results](Expected results)
-* [Known issues](Known issues)
-* [Limitations and potential enhancements](Limitations and potential enhancements)
-* [Release notes](Release notes)
-* [Getting started with Webgoat sample](Getting started with Webgoat sample)
+* [CAST AIP platform compatibility](#cast-aip-platform-compatibility)
+* [Supported DBMS servers](#supported-dbms-servers)
+* [Prerequisites](#prerequisites)
+* [Installation instructions](#installation-instructions)
+* [Usage](#usage)
+* [Expected results](#expected-results)
+* [Known issues](#known-issues)
+* [Limitations and potential enhancements](#limitations-and-potential-enhancements)
+* [Release notes](#release-notes)
+* [Getting started with Webgoat sample](#getting-started-with-webgoat-sample)
 
 
 ## Description
