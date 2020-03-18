@@ -1,16 +1,16 @@
 ## Content
-* Description
-* In what situation should you install this extension ?
-* CAST AIP platform compatibility
-* Supported DBMS servers
-* Prerequisites
-* Installation instructions
-* Usage
-* Expected results
-* Known issues
-* Limitations and potential enhancements
-* Release notes
-* Getting started with Webgoat sample
+* [Description](Description)
+* [In what situation should you install this extension ?](In what situation should you install this extension ?)
+* [CAST AIP platform compatibility](CAST AIP platform compatibility)
+* [Supported DBMS servers](Supported DBMS servers)
+* [Prerequisites](Prerequisites)
+* [Installation instructions](Installation instructions)
+* [Usage](Usage)
+* [Expected results](Expected results)
+* [Known issues](Known issues)
+* [Limitations and potential enhancements](Limitations and potential enhancements)
+* [Release notes](Release notes)
+* [Getting started with Webgoat sample](Getting started with Webgoat sample)
 
 
 ## Description
