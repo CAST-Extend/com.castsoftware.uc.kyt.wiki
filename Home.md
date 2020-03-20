@@ -50,7 +50,6 @@ _Note: algorithm 10, 11, 12 and 13 can generate big and complex views, and somet
   - algorithm 13: experimental.
 some algortihms will select all riskiest paths: paths from transaction entry point to transaction's end points and going throught critical violations
 
-another algorithm will select all riskiest paths from transaction's entry point to critical violations, stopping exploration at the last critical violation met
 
 Paths are then graphically illustrated: in a PNG, SVG or HTML/JS view or inserted into CAST Enligthen tool.
 * Color code: visualisations use the following color code:
