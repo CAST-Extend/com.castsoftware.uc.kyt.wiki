@@ -156,8 +156,16 @@ IMPORTANT: be sure to follow JSON syntax (especially double the '\' symbol, and 
      **It is strongly recommended to do a backup of schemas prior to execute that command**
 
 ## Expected results
-Visualisatons of transactions paths with critical violations.
+Visualisations of transactions paths with critical violations.
 Sometimes, some algorithms will not highlight anything.
+Kyt will produce the following folder under the `output-root-folder` :
+
+  * one folder [_kyt-viewer]: containing viewers for visualisation; one per type of output format
+  * one folder per transaction: if automatic mode was used, folder are named like [ROB]_01 ..., [EFF]_01 ..., [SEC]_01 ...
+
+    Otherwise, `subfolder` entry of the transaction's declaration in config file is used as subfolder name.
+
+    Folder `_gviz `contains visualisations: PNG, and SVG files.
 
 ## Known issues
 Does not support application analysed with CAST AIP version prior to 8.3.15
