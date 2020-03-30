@@ -175,7 +175,12 @@ Error management not fully covered, some uncaught exception might occur.
 Currently KyT uses direct access to CAST CSS to get Software Intelligence facts; REST API could be used instead.
 
 ## Release notes
-1.0.0 : First version of KyT extension.
+  * 1.0.0 : First version of KyT extension.
+  * 1.0.2 : Fixes issues:
+    - Views are not visible in Enlighten for CAST v8.3.19+
+    - Missing " in some .cmd files
+    - Wrong CSS database name in try.config.json.template and missing "with-critical-violations" in default options
+    - layout of root node in legacy Enlighten views for views with multiple paths
 
 ## Configuration file options
 TbW
