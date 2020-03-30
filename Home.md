@@ -10,7 +10,7 @@
 * [Known issues](#known-issues)
 * [Limitations and potential enhancements](#limitations-and-potential-enhancements)
 * [Release notes](#release-notes)
-* [Getting started with Webgoat sample](#getting-started-with-webgoat-sample)
+* [Configuration file options](#configuration-file-options)
 
 
 
@@ -176,4 +176,7 @@ Currently KyT uses direct access to CAST CSS to get Software Intelligence facts;
 
 ## Release notes
 1.0.0 : First version of KyT extension.
+
+## Configuration file options
+TbW
 
