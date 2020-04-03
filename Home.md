@@ -182,7 +182,7 @@ Currently KyT uses direct access to CAST CSS to get Software Intelligence facts;
     - Wrong CSS database name in try.config.json.template and missing "with-critical-violations" in default options
     - layout of root node in legacy Enlighten views for views with multiple paths
   * 1.0.3 :
-    - factoriation of config.json filename in one cmd script called by all cmd scripts in bin folder
+    - factorisation of config.json filename in one cmd script called by all cmd scripts in bin folder
     - add ugly icon
     - set exploration timeout to 6 seconds (was 5 minutes) for some algorithms
     - fix small issues with cached transaction list file
